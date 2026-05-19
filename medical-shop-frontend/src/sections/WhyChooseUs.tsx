@@ -1,0 +1,3 @@
+import { ShieldCheck, Truck, Headset, Stethoscope } from 'lucide-react';import { SectionHeader } from '@/ui/SectionHeader';
+const items=[['Fast Delivery',Truck],['Trusted Medicines',ShieldCheck],['Certified Pharmacists',Stethoscope],['24/7 Support',Headset]];
+export const WhyChooseUs=()=> <section className='mx-auto max-w-7xl px-6 py-16'><SectionHeader title='Why Choose Us' subtitle='Built for premium care'/><div className='grid gap-5 md:grid-cols-4'>{items.map(([t,I])=><div key={String(t)} className='rounded-2xl bg-panel/80 p-5'><I className='mb-3 text-cyanGlow'/><h3>{t}</h3></div>)}</div></section>;

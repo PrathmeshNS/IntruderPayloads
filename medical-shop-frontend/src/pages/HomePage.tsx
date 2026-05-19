@@ -1,0 +1,2 @@
+import { Hero } from '@/sections/Hero';import { FeaturedMedicines } from '@/sections/FeaturedMedicines';import { CategoriesSection } from '@/sections/CategoriesSection';import { WhyChooseUs } from '@/sections/WhyChooseUs';import { ProductShowcase,Testimonials,AppPromo,FAQ } from '@/sections/ExtraSections';
+export default function HomePage(){return <><Hero/><FeaturedMedicines/><CategoriesSection/><WhyChooseUs/><ProductShowcase/><Testimonials/><AppPromo/><FAQ/></>;}

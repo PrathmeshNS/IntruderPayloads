@@ -1,0 +1,2 @@
+import { categories } from '@/constants/data';import { SectionHeader } from '@/ui/SectionHeader';
+export const CategoriesSection=()=> <section className='mx-auto max-w-7xl px-6 py-16'><SectionHeader title='Categories' subtitle='Everything for modern healthcare'/><div className='grid gap-4 sm:grid-cols-2 lg:grid-cols-4'>{categories.map(c=><div key={c} className='rounded-2xl border border-cyanGlow/30 bg-white/5 p-4 transition hover:-translate-y-1 hover:bg-cyanGlow/10'>{c}</div>)}</div></section>;

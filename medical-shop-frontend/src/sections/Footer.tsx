@@ -1,0 +1,1 @@
+export const Footer=()=> <footer className='mt-16 border-t border-white/10 bg-ink/70 px-6 py-10 text-center text-slate-300'>© {new Date().getFullYear()} MediNova. Premium futuristic pharmacy UI.</footer>;
